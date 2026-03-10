@@ -1,0 +1,18 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 150px);
+  gap: 10px;
+}
+
+.list {
+  display: block;
+}
+
+.item {
+  padding: 10px;
+  border: 1px solid black;
+}
+
+.hover {
+  background-color: lightblue;
+}
